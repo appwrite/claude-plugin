@@ -10,4 +10,4 @@ When a pull request has a summary comment from Appwrite Review (its body contain
 
 - Do not call `resolveReviewThread`, and do not resolve those threads in the GitHub UI. A resolved thread stays open in Appwrite Review's summary, so the tier stays capped.
 - Fix the code, or reply on that thread. Appwrite Review resolves the thread when a later review sees the fix, or when it dismisses the finding after the reply.
-- `review-status` reads the review. `review-learn` saves a lasting rule. `review-setup` changes `.hansi.json`. `review-loop` fixes until Tier S.
+- `review-status` reads the review. `review-learn` saves a lasting rule. `review-setup` changes `appwrite.review.json`. `review-loop` fixes until Tier S.
